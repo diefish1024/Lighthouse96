@@ -1,0 +1,12 @@
+/build/
+/var/
+/.agents/
+/.codex/
+
+*.o
+*.d
+*.log
+core
+core.*
+.DS_Store
+compile_commands.json

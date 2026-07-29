@@ -1,0 +1,31 @@
+[Unit]
+Description=Lighthouse 96 proxy and information server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=lighthouse96
+Group=lighthouse96
+WorkingDirectory=/opt/lighthouse96
+ExecStart=/opt/lighthouse96/build/lighthouse96 \
+    --listen 127.0.0.1 \
+    --port 18096 \
+    --portal-host lighthouse.cwinf.top \
+    --cache /var/lib/lighthouse96/cache \
+    --state /var/lib/lighthouse96/state \
+    --capacity 2147483648 \
+    --max-object 8388608 \
+    --ttl 3600 \
+    --timeout 20
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/lighthouse96
+LimitNOFILE=4096
+
+[Install]
+WantedBy=multi-user.target

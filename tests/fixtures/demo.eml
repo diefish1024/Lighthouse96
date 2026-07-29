@@ -1,0 +1,9 @@
+From: Project Beacon <beacon@example.test>
+To: Demo User <demo@lighthouse.local>
+Subject: Lighthouse cache recovery notes
+Date: Mon, 29 Jul 1996 14:00:00 +0800
+Message-ID: <demo-1@lighthouse.local>
+Content-Type: text/plain; charset=us-ascii
+
+The overnight cache test completed successfully.
+The important course pages remain available after the external link is disconnected.

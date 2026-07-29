@@ -1,0 +1,2 @@
+Lighthouse 96 origin fixture.
+This object should cross the external link once and then come from cache.
